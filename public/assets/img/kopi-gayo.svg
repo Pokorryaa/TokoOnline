@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Kopi Arabika Gayo">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f7efe3"/>
+            <stop offset="1" stop-color="#e9d8c2"/>
+        </linearGradient>
+        <linearGradient id="bag" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#134e4a"/>
+            <stop offset="1" stop-color="#0f766e"/>
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#bg)"/>
+    <circle cx="660" cy="120" r="130" fill="#ffffff" opacity="0.4"/>
+    <circle cx="120" cy="500" r="120" fill="#ffffff" opacity="0.35"/>
+    <ellipse cx="400" cy="492" rx="190" ry="26" fill="#8a6b4a" opacity="0.18"/>
+    <path d="M285 150h230l18 40H267z" fill="#0b3b38"/>
+    <rect x="285" y="185" width="230" height="290" rx="16" fill="url(#bag)"/>
+    <rect x="315" y="245" width="170" height="170" rx="14" fill="#f7efe3"/>
+    <text x="400" y="292" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" letter-spacing="5" fill="#8a6b4a">SINGLE ORIGIN</text>
+    <text x="400" y="345" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="3" fill="#134e4a">GAYO</text>
+    <text x="400" y="375" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#8a6b4a">ARABIKA &#183; 250 GRAM</text>
+    <path d="M400 396v-6" stroke="#d6bfa5" stroke-width="2"/>
+    <g fill="#7a4b2a">
+        <ellipse cx="205" cy="420" rx="20" ry="30" transform="rotate(-25 205 420)"/>
+        <path d="M205 393c8 18 8 36 0 54" stroke="#4a2a16" stroke-width="3" fill="none"/>
+        <ellipse cx="600" cy="445" rx="20" ry="30" transform="rotate(20 600 445)"/>
+        <path d="M600 418c-8 18-8 36 0 54" stroke="#4a2a16" stroke-width="3" fill="none"/>
+        <ellipse cx="640" cy="390" rx="15" ry="23" transform="rotate(35 640 390)"/>
+    </g>
+</svg>

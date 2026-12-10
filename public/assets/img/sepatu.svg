@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sepatu Sneakers Casual">
+    <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#eef1f4"/>
+            <stop offset="1" stop-color="#dbe1e8"/>
+        </linearGradient>
+        <linearGradient id="shoe" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#e3e9f0"/>
+        </linearGradient>
+    </defs>
+    <rect width="800" height="600" fill="url(#bg)"/>
+    <circle cx="650" cy="130" r="120" fill="#ffffff" opacity="0.5"/>
+    <circle cx="150" cy="480" r="110" fill="#ffffff" opacity="0.35"/>
+    <ellipse cx="400" cy="470" rx="220" ry="26" fill="#5c6b7a" opacity="0.18"/>
+    <path d="M215 400c-4-28 16-50 48-56l72-12 58-58c22-22 52-18 68 6l42 60 72 20c34 10 52 32 50 58l-2 18c-2 14-14 24-28 24H243c-18 0-32-14-32-32z"
+          fill="url(#shoe)" stroke="#b9c4d1" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M211 432h412c0 18-14 32-32 32H243c-18 0-32-14-32-32z" fill="#1f2937"/>
+    <path d="M300 340l54 34M320 322l54 34M340 304l54 34" stroke="#94a3b8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M470 300c-6 28 6 52 30 62" fill="none" stroke="#0f766e" stroke-width="8" stroke-linecap="round"/>
+    <path d="M520 330c10 4 18 12 22 24" fill="none" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="560" cy="388" r="8" fill="#0f766e"/>
+    <path d="M250 380c44 10 86 10 128 0" fill="none" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+</svg>
