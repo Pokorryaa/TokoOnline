@@ -15,6 +15,7 @@ Admin memiliki panel khusus untuk mengelola data produk dan kategori, memverifik
 ## Fitur
 
 ### Pelanggan
+
 - Katalog produk dengan pencarian, filter kategori, dan pengurutan harga/nama.
 - Halaman detail produk.
 - Keranjang belanja (tambah, ubah jumlah, hapus, kosongkan).
@@ -25,6 +26,7 @@ Admin memiliki panel khusus untuk mengelola data produk dan kategori, memverifik
 - Registrasi dan login.
 
 ### Admin
+
 - Dashboard ringkasan toko.
 - CRUD produk (tambah, edit, hapus, aktif/nonaktif).
 - CRUD kategori.
@@ -34,13 +36,13 @@ Admin memiliki panel khusus untuk mengelola data produk dan kategori, memverifik
 
 ## Teknologi
 
-| Komponen | Versi |
-|---|---|
-| PHP | 8.3+ (diuji pada 8.4) |
-| Laravel | 13.x |
-| Tailwind CSS | 4.x |
-| Vite | 8.x |
-| Database | SQLite (default) / MySQL |
+| Komponen     | Versi                    |
+| ------------ | ------------------------ |
+| PHP          | 8.3+ (diuji pada 8.4)    |
+| Laravel      | 13.x                     |
+| Tailwind CSS | 4.x                      |
+| Vite         | 8.x                      |
+| Database     | SQLite (default) / MySQL |
 
 ## Kebutuhan Sistem
 
@@ -53,108 +55,108 @@ Admin memiliki panel khusus untuk mengelola data produk dan kategori, memverifik
 
 1. **Clone repository**
 
-   ```bash
-   git clone https://github.com/Pokorryaa/TokoOnline.git
-   cd TokoOnline
-   ```
+    ```bash
+    git clone https://github.com/Pokorryaa/TokoOnline.git
+    cd TokoOnline
+    ```
 
 2. **Install dependency PHP**
 
-   ```bash
-   composer install
-   ```
+    ```bash
+    composer install
+    ```
 
 3. **Siapkan file environment**
 
-   ```bash
-   copy .env.example .env
-   ```
+    ```bash
+    copy .env.example .env
+    ```
 
-   Di Linux/macOS:
+    Di Linux/macOS:
 
-   ```bash
-   cp .env.example .env
-   ```
+    ```bash
+    cp .env.example .env
+    ```
 
 4. **Generate application key**
 
-   ```bash
-   php artisan key:generate
-   ```
+    ```bash
+    php artisan key:generate
+    ```
 
 5. **Konfigurasi database**
 
-   Secara default aplikasi memakai SQLite. Buat file database jika belum ada:
+    Secara default aplikasi memakai SQLite. Buat file database jika belum ada:
 
-   ```bash
-   type nul > database\database.sqlite
-   ```
+    ```bash
+    type nul > database\database.sqlite
+    ```
 
-   Di Linux/macOS:
+    Di Linux/macOS:
 
-   ```bash
-   touch database/database.sqlite
-   ```
+    ```bash
+    touch database/database.sqlite
+    ```
 
-   Jika ingin memakai MySQL, ubah bagian berikut pada `.env`:
+    Jika ingin memakai MySQL, ubah bagian berikut pada `.env`:
 
-   ```env
-   DB_CONNECTION=mysql
-   DB_HOST=127.0.0.1
-   DB_PORT=3306
-   DB_DATABASE=toko_online
-   DB_USERNAME=root
-   DB_PASSWORD=
-   ```
+    ```env
+    DB_CONNECTION=mysql
+    DB_HOST=127.0.0.1
+    DB_PORT=3306
+    DB_DATABASE=toko_online
+    DB_USERNAME=root
+    DB_PASSWORD=
+    ```
 
 6. **Jalankan migrasi dan seeder**
 
-   ```bash
-   php artisan migrate --seed
-   ```
+    ```bash
+    php artisan migrate --seed
+    ```
 
-   Seeder akan membuat kategori, produk contoh, pesanan demo, serta akun admin dan pelanggan.
+    Seeder akan membuat kategori, produk contoh, pesanan demo, serta akun admin dan pelanggan.
 
 7. **Install dependency frontend dan build asset**
 
-   ```bash
-   npm install
-   npm run build
-   ```
+    ```bash
+    npm install
+    npm run build
+    ```
 
-   Untuk development, gunakan `npm run dev` agar perubahan Tailwind langsung ter-reload.
+    Untuk development, gunakan `npm run dev` agar perubahan Tailwind langsung ter-reload.
 
 8. **Jalankan aplikasi**
 
-   ```bash
-   php artisan serve
-   ```
+    ```bash
+    php artisan serve
+    ```
 
-   Buka `http://127.0.0.1:8000`.
+    Buka `http://127.0.0.1:8000`.
 
-   Jika memakai Laragon, akses melalui `http://localhost/TokoOnline/public` (sesuaikan dengan lokasi folder).
+    Jika memakai Laragon, akses melalui `http://localhost/TokoOnline/public` (sesuaikan dengan lokasi folder).
 
 ## Akun Login Contoh
 
-| Role | Email | Password | Akses |
-|---|---|---|---|
-| Admin | `admin@toko.test` | `admin123` | `/admin` |
-| Pelanggan | `budi@mail.test` | `pelanggan123` | `/` |
+| Role      | Email             | Password       | Akses    |
+| --------- | ----------------- | -------------- | -------- |
+| Admin     | `admin@toko.test` | `admin123`     | `/admin` |
+| Pelanggan | `budi@mail.test`  | `pelanggan123` | `/`      |
 
 Akun di atas dibuat otomatis oleh `DatabaseSeeder`. Ganti password jika aplikasi dipakai di lingkungan publik.
 
 ## Halaman Utama
 
-| Halaman | URL |
-|---|---|
-| Katalog produk | `/` |
-| Detail produk | `/produk/{slug}` |
-| Keranjang | `/keranjang` |
-| Checkout | `/checkout` |
-| Riwayat pesanan | `/pesanan` |
-| Login | `/masuk` |
-| Registrasi | `/daftar` |
-| Panel admin | `/admin` |
+| Halaman         | URL              |
+| --------------- | ---------------- |
+| Katalog produk  | `/`              |
+| Detail produk   | `/produk/{slug}` |
+| Keranjang       | `/keranjang`     |
+| Checkout        | `/checkout`      |
+| Riwayat pesanan | `/pesanan`       |
+| Login           | `/masuk`         |
+| Registrasi      | `/daftar`        |
+| Panel admin     | `/admin`         |
 
 ## Menjalankan Test
 
@@ -165,3 +167,5 @@ php artisan test
 ## Lisensi
 
 Proyek ini dibuat untuk keperluan pembelajaran. Silakan gunakan dan modifikasi sesuai kebutuhan.
+
+--
